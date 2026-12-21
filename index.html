@@ -1,0 +1,321 @@
+<title>Quods Bouchiba | Portfolio</title>
+
+<style>
+:root {
+  --navy: #14263d;
+  --gold: #b39156;
+  --cream: #faf7f0;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: #263448;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+header {
+  background: var(--navy);
+  color: white;
+  padding: 20px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px;
+  display: inline-block;
+}
+
+nav a:hover { color: var(--gold); }
+
+.hero {
+  background: var(--navy);
+  color: white;
+  padding: 90px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.hero img {
+  width: 250px;
+  border-radius: 150px 150px 12px 12px;
+  border: 2px solid var(--gold);
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(40px, 6vw, 75px);
+  margin: 10px 0;
+}
+
+h2 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  color: var(--navy);
+}
+
+.eyebrow {
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--navy);
+  padding: 12px 22px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  margin: 8px 5px 0 0;
+}
+
+section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 60px 25px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.tile {
+  background: white;
+  border-top: 3px solid var(--gold);
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px #00000008;
+  transition: transform .2s;
+}
+
+.tile:hover {
+  transform: translateY(-5px);
+}
+
+.tags span {
+  display: inline-block;
+  border: 1px solid var(--gold);
+  padding: 6px 15px;
+  border-radius: 30px;
+  margin: 5px;
+}
+
+footer {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+@media(max-width: 650px) {
+  .hero { padding: 50px 25px; }
+  section { padding: 35px 20px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<strong>QB | Portfolio</strong>
+<nav>
+<a href="#about">About</a>
+<a href="#experience">Experience</a>
+<a href="#education">Education</a>
+<a href="#projects">Projects</a>
+<a href="#certificates">Certificates</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero">
+<div>
+<div class="eyebrow">Educator · Translator · Creative</div>
+<h1>Quods Bouchiba</h1>
+<p>Connecting people, languages and cultures through education, communication and creativity.</p>
+<a class="btn" href="#projects">Explore my work</a>
+<a class="btn" href="#contact">Get in touch</a>
+</div>
+
+<img src="profile.jpg" alt="Quods Bouchiba" onerror="this.style.display='none'">
+</div>
+
+<section id="about">
+<div class="eyebrow">01 / Introduction</div>
+<h2>About me</h2>
+
+<p>I am an English language educator and Master's student in Professional Translation, with international teaching experience in Tunisia, Türkiye and Egypt.</p>
+
+<p>My interests bring together education, languages, intercultural communication, leadership and creative storytelling. I am passionate about continuous learning and creating meaningful connections across cultures.</p>
+
+<div class="tags">
+<span>Arabic · Native</span>
+<span>English · C1</span>
+<span>French · C1</span>
+<span>Turkish · Basic</span>
+</div>
+</section>
+
+<section id="experience">
+<div class="eyebrow">02 / Career</div>
+<h2>Professional Experience</h2>
+
+<div class="grid">
+
+<div class="tile">
+<h3>English Instructor</h3>
+<strong>Institut Bourguiba des Langues Vivantes</strong>
+<p>Tunisia | 2026</p>
+<p>English language instruction and communicative learning activities.</p>
+</div>
+
+<div class="tile">
+<h3>English Instructor</h3>
+<strong>Globe American Academy</strong>
+<p>Egypt | 2026</p>
+<p>English language teaching in an international educational environment.</p>
+</div>
+
+<div class="tile">
+<h3>English Teacher</h3>
+<strong>Mefkure School</strong>
+<p>Türkiye | 2025</p>
+<p>Early childhood education, interactive lessons and English speaking activities.</p>
+</div>
+
+<div class="tile">
+<h3>ESL Teacher</h3>
+<strong>AVSI Middle East</strong>
+<p>2024</p>
+<p>English language education and community engagement.</p>
+</div>
+
+</div>
+</section>
+
+<section id="education">
+<div class="eyebrow">03 / Learning</div>
+<h2>Education & Training</h2>
+
+<div class="grid">
+
+<div class="tile">
+<h3>Professional Master's in Translation</h3>
+<p>University of Manouba</p>
+<p>English – French – Arabic</p>
+<p>2025 – Present</p>
+</div>
+
+<div class="tile">
+<h3>Bachelor's Degree</h3>
+<p>English Language, Literature and Civilization</p>
+<p>University of Manouba | 2024</p>
+</div>
+
+<div class="tile">
+<h3>Tunis School of Politics</h3>
+<p>Civil Society Programme</p>
+<p>Civic and political training | 2026</p>
+</div>
+
+</div>
+</section>
+
+<section id="projects">
+<div class="eyebrow">04 / Selected Work</div>
+<h2>Projects & Creative Portfolio</h2>
+
+<div class="grid">
+
+<div class="tile">
+<h3>The English Society</h3>
+<p>Founder | University of Manouba</p>
+<p>Speak. Connect. Inspire.</p>
+<p>Promoting communication, cultural exchange and soft skills.</p>
+</div>
+
+<div class="tile">
+<h3>Translation</h3>
+<p>Cultural, religious and audiovisual translation.</p>
+<p>Translation samples and academic projects.</p>
+</div>
+
+<div class="tile">
+<h3>Photography</h3>
+<p>Visual storytelling, travel and creative photography.</p>
+</div>
+
+<div class="tile">
+<h3>Video & Content Creation</h3>
+<p>Mobile filmmaking, video editing and digital storytelling.</p>
+</div>
+
+<div class="tile">
+<h3>Leadership & Civil Society</h3>
+<p>Project coordination, volunteering and intercultural initiatives.</p>
+</div>
+
+</div>
+</section>
+
+<section id="certificates">
+<div class="eyebrow">05 / Development</div>
+<h2>Certificates & Diplomas</h2>
+
+<div class="grid">
+
+<div class="tile">
+<h3>International Teaching</h3>
+<p>Teaching experience in Türkiye and Egypt.</p>
+</div>
+
+<div class="tile">
+<h3>Professional Development</h3>
+<p>Education, communication and project management.</p>
+</div>
+
+<div class="tile">
+<h3>Creative Training</h3>
+<p>Mobile filmmaking and digital content creation.</p>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<div class="eyebrow">06 / Connect</div>
+<h2>Let's work together</h2>
+
+<p>Open to professional opportunities in education, translation, communication and creative projects.</p>
+
+<p>Based in Tunisia | Open to international opportunities</p>
+
+<!-- Add your email, LinkedIn and CV links here later. -->
+
+</section>
+
+<footer>
+<p>© 2026 Quods Bouchiba | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
